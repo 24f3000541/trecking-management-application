@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+dump.rdb
+
+# Frontend
+node_modules/
+dist/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
