@@ -11,17 +11,17 @@ import UserSettings from '@/pages/User/Settings.vue';
 import AdminLayout from '@/layouts/AdminLayout.vue';
 import AdminDashboard from "@/pages/Admin/Dashboard.vue"
 import AdminTreks from "@/pages/Admin/Treks.vue"
+import AdminStaff from "@/pages/Admin/Staff.vue"
 import AdminUsers from "@/pages/Admin/Users.vue"
 import AdminBookings from "@/pages/Admin/Bookings.vue"
-import AdminSettings from "@/pages/Admin/Settings.vue"
-import AssignedTreks from '@/pages/Staff/AssignedTreks.vue';
+import AdminReports from "@/pages/Admin/Reports.vue"
 import Attendence from '@/pages/Staff/Attendence.vue';
 import StaffDashboard from '@/pages/Staff/Dashboard.vue'
 import Participants from '@/pages/Staff/Participants.vue';
 import StaffProfile from '@/pages/Staff/Profile.vue'
-import StaffSettings from '@/pages/Staff/Settings.vue'
 import StaffLayout from '@/layouts/StaffLayout.vue';
 import TrekDetails from '@/pages/User/TrekDetails.vue'
+import ManageTreks from '@/pages/Staff/ManageTreks.vue';
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
@@ -76,6 +76,10 @@ const router = createRouter({
           component:AdminTreks
         },
         {
+          path:'staff',
+          component:AdminStaff
+        },
+        {
           path:'users',
           component:AdminUsers
         },
@@ -84,8 +88,8 @@ const router = createRouter({
           component:AdminBookings
         },
         {
-          path:'settings',
-          component:AdminSettings
+          path:'reports',
+          component:AdminReports
         }
       ]
     },
@@ -98,8 +102,8 @@ const router = createRouter({
           component:StaffDashboard
         },
         {
-          path:'assignedtreks',
-          component:AssignedTreks
+          path:'treks/manage',
+          component:ManageTreks
         },
         {
           path:'attendence',
@@ -112,10 +116,6 @@ const router = createRouter({
         {
           path:'profile',
           component:StaffProfile
-        },
-        {
-          path:'settings',
-          component:StaffSettings
         }
       ]
     }

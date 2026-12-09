@@ -20,6 +20,11 @@
                 v-model="searchQuery"
                 @keyup.enter="searchTreks"
             >
+            <input 
+                type="text"
+                placeholder="Search by location..."
+                v-model="searchQuery"
+            >
 
             <select v-model="selectedDifficulty">
                 <option value="">Difficulty</option>
@@ -66,6 +71,7 @@ const treks = ref([])
 const searchQuery=ref('')
 const selectedDifficulty = ref('')
 const selectedDuration = ref('')
+const locationFilter=ref('')
 
 const getTreks = async () => {
 
@@ -98,7 +104,8 @@ const searchTreks=async () => {
             params:{
                 query: searchQuery.value,
                 difficulty:selectedDifficulty.value,
-                duration:selectedDuration.value
+                duration:selectedDuration.value,
+                location:locationFilter.value
             }
         })
         treks.value=response.data

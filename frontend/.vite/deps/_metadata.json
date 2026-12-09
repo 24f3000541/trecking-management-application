@@ -1,0 +1,32 @@
+{
+  "hash": "7ac3d4e6",
+  "configHash": "c834dd6e",
+  "lockfileHash": "8802d9b6",
+  "browserHash": "6e904dac",
+  "optimized": {
+    "bootstrap/dist/js/bootstrap.bundle.min.js": {
+      "src": "../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "file": "bootstrap_dist_js_bootstrap__bundle__min__js.js",
+      "fileHash": "88c3568f",
+      "needsInterop": true
+    },
+    "vue-router": {
+      "src": "../../node_modules/vue-router/dist/vue-router.js",
+      "file": "vue-router.js",
+      "fileHash": "03ae4cd4",
+      "needsInterop": false
+    },
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "a811fc73",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "vue.runtime.esm-bundler-CR3Nwe7D": {
+      "file": "vue.runtime.esm-bundler-CR3Nwe7D.js",
+      "isDynamicEntry": false
+    }
+  }
+}

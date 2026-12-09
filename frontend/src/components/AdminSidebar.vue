@@ -26,11 +26,11 @@
             </RouterLink>
     
             <RouterLink
-                to="/admin/users"
+                to="/admin/staff"
                 class="menu-item"
             >
                 <i class="bi bi-people-fill"></i>
-                Users
+                Staff
             </RouterLink>
     
             <RouterLink
@@ -41,21 +41,22 @@
                 Bookings
             </RouterLink>
     
-            <!-- <RouterLink
+            <RouterLink
+                to="/admin/users"
+                class="menu-item"
+            >
+                <i class="bi bi-people-fill"></i>
+                Users
+            </RouterLink>
+    
+            <RouterLink
                 to="/admin/reports"
                 class="menu-item"
             >
                 <i class="bi bi-bar-chart-fill"></i>
                 Reports
-            </RouterLink> -->
-    
-            <RouterLink
-                to="/admin/settings"
-                class="menu-item"
-            >
-                <i class="bi bi-gear-fill"></i>
-                Settings
             </RouterLink>
+
     
         </nav>
     

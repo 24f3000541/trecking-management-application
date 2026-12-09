@@ -19,11 +19,11 @@
             </RouterLink>
     
             <RouterLink
-                to="/staff/assignedtreks"
-                active-class="active-link"
+                to="/staff/treks/manage"
+                class="menu-item"
             >
-                <i class="bi bi-map"></i>
-                Assigned Treks
+            <i class="bi bi-map-fill"></i>
+                Manage Treks
             </RouterLink>
     
             <RouterLink
@@ -50,19 +50,11 @@
                 Profile
             </RouterLink>
     
-            <RouterLink
-                to="/staff/settings"
-                active-class="active-link"
-            >
-                <i class="bi bi-gear"></i>
-                Settings
-            </RouterLink>
-    
         </nav>
     
         <div class="logout">
     
-            <button>
+            <button @click="logout">
     
                 <i class="bi bi-box-arrow-right"></i>
     
@@ -78,6 +70,17 @@
     
     <script setup>
     import { RouterLink } from "vue-router";
+import { useRouter } from 'vue-router'
+
+const router = useRouter()
+
+function logout() {
+  // Clear authentication data
+  localStorage.clear()
+
+  // Redirect to login page
+  router.replace('/')
+}
     </script>
     
     <style scoped>
